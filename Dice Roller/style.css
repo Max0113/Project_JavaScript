@@ -1,0 +1,41 @@
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: bold;
+    color: #fff;
+}
+
+.head {
+    width: 40%;
+    background-color: #0077b6;
+    display: block;
+    justify-content: center;
+    text-align: center;
+    margin: 20px auto;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.Entre_bloc {
+    padding: 25px 0px 15px 0px;
+}
+
+.Entre_bloc input {
+    width: 80px;
+    text-align: center;
+    outline: none;
+    padding: 3px;
+    border: 2px #005e91 solid;
+    border-radius: 5px;
+}
+
+.Entre_bloc #button {
+    padding: 4px;
+    background-color: #16aeff;
+    border: none;
+    border-radius: 3px;
+    font-size: 0.7rem;
+}

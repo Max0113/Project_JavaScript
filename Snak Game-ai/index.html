@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <h1>SNAKE GAME</h1>
+
+        <div class="score-board">
+            Score: <span id="score">0</span>
+        </div>
+
+        <div class="game-board" id="game-board"></div>
+
+        <div class="controls">
+            <button id="restart-btn" onclick="resetGame()">Restart Game</button>
+        </div>
+
+        <div class="mobile-controls">
+            <button class="d-pad" onclick="handleMobileInput('ArrowUp')">▲</button>
+            <div class="d-pad-row">
+                <button class="d-pad" onclick="handleMobileInput('ArrowLeft')">◀</button>
+                <button class="d-pad" onclick="handleMobileInput('ArrowRight')">▶</button>
+            </div>
+            <button class="d-pad" onclick="handleMobileInput('ArrowDown')">▼</button>
+        </div>
+
+        <p class="instruction">Use <strong>Arrow Keys</strong> to move</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

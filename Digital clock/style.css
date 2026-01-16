@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-image: url("téléchargement\ \(9\).jfif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    backdrop-filter: blur(10px);
+    background-color: rgba(177, 177, 177, 0.231);
+    padding: 40px 20%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-size: 3rem;
+    color: #fff;
+    font-weight: bold;
+    display: block;
+}

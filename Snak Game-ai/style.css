@@ -1,0 +1,130 @@
+:root {
+    --bg-color: #2c3e50;
+    --board-bg: #ecf0f1;
+    --snake-color: #27ae60;
+    --snake-head: #2ecc71;
+    --food-color: #e74c3c;
+    --text-color: #ecf0f1;
+    --accent-color: #f1c40f;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--bg-color);
+    font-family: 'Press Start 2P', cursive; /* Retro gaming font */
+    color: var(--text-color);
+}
+
+.game-container {
+    text-align: center;
+    max-width: 90vw;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--accent-color);
+    text-shadow: 2px 2px #000;
+}
+
+.score-board {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.game-board {
+    background-color: var(--board-bg);
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-columns: repeat(20, 1fr);
+    border: 5px solid #34495e;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.snake {
+    background-color: var(--snake-color);
+    border: 1px solid #229954;
+}
+
+/* Make the head distinct */
+.snake.head {
+    background-color: var(--snake-head);
+    border-radius: 2px;
+}
+
+.food {
+    background-color: var(--food-color);
+    border: 1px solid #c0392b;
+    border-radius: 50%;
+    transform: scale(0.8);
+}
+
+.controls {
+    margin-top: 20px;
+}
+
+button {
+    background-color: var(--accent-color);
+    border: none;
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    box-shadow: 0 4px #d4ac0d;
+    transition: all 0.1s;
+}
+
+button:active {
+    box-shadow: 0 0 #d4ac0d;
+    transform: translateY(4px);
+}
+
+.instruction {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    color: #bdc3c7;
+}
+
+/* Mobile Controls (hidden by default on desktop) */
+.mobile-controls {
+    display: none;
+    margin-top: 20px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mobile-controls button {
+    width: 50px;
+    height: 50px;
+    margin: 5px;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+.d-pad-row {
+    display: flex;
+}
+
+/* Responsiveness */
+@media (max-width: 500px) {
+    .game-board {
+        width: 300px;
+        height: 300px;
+    }
+    
+    .mobile-controls {
+        display: flex; /* Show keys on mobile */
+    }
+
+    .instruction {
+        display: none; /* Hide keyboard instruction on mobile */
+    }
+}

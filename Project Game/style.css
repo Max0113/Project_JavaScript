@@ -1,0 +1,47 @@
+*{
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    align-items: center;     /* centre verticalement */
+    height: 100vh;           /* prend toute la hauteur de la fenêtre */
+    margin: 0;
+    text-align: center;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+h1{
+    font-size: 5rem;
+}
+
+.button {
+    display: block;
+}
+
+button {
+    padding: 10px;
+    margin: 3px;
+    background-color: bisque;
+    border: 1px #000 solid;
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: #000;
+    color: bisque;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+}

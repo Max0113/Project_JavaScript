@@ -1,0 +1,50 @@
+* {
+    font-family: sans-serif;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.class {
+    display: flex;
+    flex-direction: column;
+    padding: 15dvh 10dvh;
+    margin: 2dvh;
+    gap: 18px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+
+#Titre {
+    color : #0acc00;
+}
+
+#Number {
+    outline: none;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+/* input */
+
+.farm {
+    gap:5px;
+    font-weight: bold;
+}
+
+#Button {
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: #0acc00;
+    color: #fff;
+}
+
+
+
