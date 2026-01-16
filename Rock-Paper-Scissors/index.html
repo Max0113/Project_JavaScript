@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="place">
+        <h1 class="title">Rock-Paper-Scissors</h1>
+        <div class="icon">
+            <button class="Rock" onclick="Addresult('Rock',0)"><i class="fa-solid fa-hand-back-fist"></i></button>
+            <button class="Paper" onclick="Addresult('Paper',1)"><i class="fa-solid fa-hand"></i></button>
+            <button class="Scissors" onclick="Addresult('Scissors',2)"><i class="fa-solid fa-hand-scissors"></i></button>
+        </div>
+        <div class="Place_Choice">
+            <p class="Choice">PLAYER :</p>
+            <P class="Choice">Computer :</P>
+        </div>
+        <div class="Result"></div>
+        <div class="Score">
+            <p class="score">Player score : 0</p>
+            <p class="score">Computer score : 0</p>
+        </div>
+    </div>
+</body>
+</html>
