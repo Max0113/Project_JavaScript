@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+.slides img {
+  width: 100%;
+  display: none;
+}
+
+img.new {
+  display: block;
+}
+
+.place {
+  position: relative;
+}
+
+button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: rgb(141, 141, 141);
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 5px; /* Optional: adds a bit of style */
+  z-index: 10; /* Ensure buttons are above images */
+}
+
+button:hover {
+  background-color: rgba(100, 100, 100, 0.8);
+}
+
+.prev {
+  left: 10px;
+}
+
+.next {
+  right: 10px;
+}
