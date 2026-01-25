@@ -7,6 +7,7 @@
 .slides img {
   width: 100%;
   display: none;
+  animation: fade 1s ease-in-out;
 }
 
 img.new {
@@ -24,11 +25,12 @@ button {
   width: 40px;
   height: 40px;
   border: none;
-  background-color: rgb(141, 141, 141);
+  background-color: rgba(0, 0, 0, 0.614);
   font-size: 20px;
   cursor: pointer;
   border-radius: 5px; /* Optional: adds a bit of style */
   z-index: 10; /* Ensure buttons are above images */
+  color: white;
 }
 
 button:hover {
@@ -41,4 +43,13 @@ button:hover {
 
 .next {
   right: 10px;
+}
+
+@keyframes fade {
+    0% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
 }
